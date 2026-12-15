@@ -1,6 +1,6 @@
 # HVAC Intelligence — Energy Simulator
 
-Simulador demonstrativo de consumo, eficiência e custo operacional de climatização, criado como case de engenharia de software aplicada à regra de negócio HVAC.
+Simulador demonstrativo de consumo, eficiência e custo operacional de climatização, criado como case independente de engenharia de software aplicada à regra de negócio HVAC. Não é um produto oficial, não foi desenvolvido sob encomenda para uma empresa específica e não possui vínculo ou endosso de fabricantes ou prestadores de serviços.
 
 ## GitHub Pages
 Em **Settings → Pages**, selecione **Deploy from a branch**, branch `main` e pasta `/(root)`. URL esperada: https://iamdatagabs.github.io/hvac/
